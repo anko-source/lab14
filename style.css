@@ -1,0 +1,23 @@
+   body {
+       font-family: sans-serif;
+       font-size: 1vw;
+       margin: 40px;
+       line-height: 1.6;
+       background-color: #f5f5f5;
+   }
+   section {
+       background: white;
+       padding: 20px;
+       margin-bottom: 20px;
+       border-left: 5px solid steelblue;
+   }
+   h2 {
+       color: steelblue;
+   }
+   blockquote {
+       margin-left: 20px;
+       padding-left: 15px;
+       border-left: 4px solid gray;
+       color: gray;
+       font-style: italic;
+   }
